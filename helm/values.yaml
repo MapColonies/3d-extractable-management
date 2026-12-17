@@ -136,6 +136,7 @@ nginx:
     gisDomain: 3d
   nginx:
     maxAge: 1728000
+    allowedMethods: 'GET, POST, DELETE, OPTIONS'
   enabled: true
   fullnameOverride: ""
 
