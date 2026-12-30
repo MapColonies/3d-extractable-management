@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.12](https://github.com/MapColonies/3d-extractable-management/compare/v1.2.11...v1.2.12) (2026-12-30)
+
+
+### Helm Changes
+
+* allow DELETE in nginx CORS preflight ([#108](https://github.com/MapColonies/3d-extractable-management/issues/108)) ([cab8f49](https://github.com/MapColonies/3d-extractable-management/commit/cab8f4948e77854809fcb7d3c3fed8e444a79e0c))
+* bump nginx to 2.6.1 to keep CORS headers on error responses ([#110](https://github.com/MapColonies/3d-extractable-management/issues/110)) ([357c044](https://github.com/MapColonies/3d-extractable-management/commit/357c044bc4deb0c3763f1585953ffd48e6547cb1))
+
 ## [1.2.11](https://github.com/MapColonies/3d-extractable-management/compare/v1.2.10...v1.2.11) (2026-11-22)
 
 
